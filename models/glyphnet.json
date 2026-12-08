@@ -1,0 +1,86 @@
+{
+ "input": 32,
+ "layers": [
+  1024,
+  256,
+  128,
+  37
+ ],
+ "models": 4,
+ "classes": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I",
+  "J",
+  "K",
+  "L",
+  "M",
+  "N",
+  "O",
+  "P",
+  "Q",
+  "R",
+  "S",
+  "T",
+  "U",
+  "V",
+  "W",
+  "X",
+  "Y",
+  "Z",
+  "none"
+ ],
+ "none": 36,
+ "activation": "relu",
+ "order": "모델 4개를 이어 붙임. 모델마다 W1[in][out], b1, W2, b2, W3, b3 (float32 little-endian). 앱은 네 모델 확률의 평균을 씀",
+ "real_acc": 0.8623,
+ "real_glyphs": 472,
+ "real_photos": 4,
+ "tesseract_acc": 0.538,
+ "members": [
+  {
+   "best_epoch": 12,
+   "synth_val_acc": 0.8867,
+   "real_acc": 0.8517,
+   "train_samples": 177080,
+   "train_sec": 157
+  },
+  {
+   "best_epoch": 9,
+   "synth_val_acc": 0.8631,
+   "real_acc": 0.839,
+   "train_samples": 177080,
+   "train_sec": 125
+  },
+  {
+   "best_epoch": 8,
+   "synth_val_acc": 0.8711,
+   "real_acc": 0.839,
+   "train_samples": 177080,
+   "train_sec": 119
+  },
+  {
+   "best_epoch": 10,
+   "synth_val_acc": 0.8767,
+   "real_acc": 0.8199,
+   "train_samples": 177080,
+   "train_sec": 97
+  }
+ ]
+}
